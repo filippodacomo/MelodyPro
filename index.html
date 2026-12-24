@@ -11,58 +11,15 @@
     <title>Melody Pro</title>
   </head>
   <body>
-    <main id="app">
-      <header>
-        <h1>Melody Pro</h1>
-        <p class="sub">Prototipo audio · fase 1</p>
-      </header>
-
-      <section class="card">
-        <label for="progression">Accordi <span class="hint">(uno per battuta)</span></label>
-        <input id="progression" value="E A B A" autocomplete="off" autocapitalize="characters" spellcheck="false" />
-        <p id="error" class="error" role="alert"></p>
-
-        <div class="row">
-          <span class="label">Tempo</span>
-          <div class="stepper">
-            <button id="bpm-down" aria-label="Diminuisci tempo">−</button>
-            <input id="bpm" type="number" inputmode="numeric" min="40" max="220" value="110" aria-label="Battiti al minuto" />
-            <button id="bpm-up" aria-label="Aumenta tempo">+</button>
-          </div>
-          <span class="unit">BPM</span>
-        </div>
-
-        <div class="row">
-          <label class="label" for="swing">Swing</label>
-          <input id="swing" type="range" min="0" max="100" value="0" />
-          <output id="swing-out" class="unit">0%</output>
-        </div>
-
-        <div class="row">
-          <label class="label" for="instrument">Accordi con</label>
-          <select id="instrument">
-            <option value="guitar">Chitarra elettrica</option>
-            <option value="piano">Pianoforte</option>
-          </select>
-        </div>
-        <p id="length" class="hint"></p>
-      </section>
-
-      <section class="player">
-        <button id="play" class="play" aria-label="Riproduci">▶</button>
-        <div>
-          <div id="status" class="status">Tocca ▶ per ascoltare</div>
-          <div id="position" class="position">Battuta – / –</div>
-        </div>
-      </section>
-
-      <section class="card mix" id="mix">
-        <h2>Mix</h2>
-      </section>
-
-      <p class="note">Sull'iPhone, se non senti nulla, togli la modalità silenziosa (interruttore laterale) e alza il volume.</p>
-      <p class="note"><a href="./samples/CREDITS.md">Crediti dei suoni</a></p>
-    </main>
+    <main id="screen"></main>
+    <div id="mini" class="mini" hidden>
+      <button id="mini-play" class="mini-play" aria-label="Riproduci">▶</button>
+      <div class="mini-info">
+        <div id="mini-title" class="mini-title"></div>
+        <div class="bar"><div id="mini-progress" class="bar-fill"></div></div>
+      </div>
+    </div>
+    <nav id="tabs" class="tabs"></nav>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

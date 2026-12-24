@@ -3,9 +3,11 @@
 Arrangiatore musicale personale: web app installabile su iPhone e PC.
 Requisiti: repository `filippodacomo/requisiti`, cartella `melody-pro`.
 
-## Stato: fase 1 — prototipo audio
-- Batteria acustica, basso elettrico e accordi (chitarra elettrica o pianoforte) con campioni di strumenti reali.
-- Progressione di accordi (uno per battuta), tempo, swing, mix con attiva/silenzia e volume.
+## Stato: fasi 2–3 — generatore e interfaccia
+- Schermate: Home, Parametri generali, Regole melodiche (semplice e avanzata), Strumenti e mix, Player.
+- Generatore di melodia con regole; accompagnamento Rock, Pop, Blues, Jazz.
+- Suoni per accordi e melodia: chitarra acustica, elettrica pulita, saturata, distorta, metal, pianoforte.
+- Salvataggio automatico sul dispositivo.
 
 ## Sviluppo
 ```bash
